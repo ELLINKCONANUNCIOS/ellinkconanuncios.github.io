@@ -1,5 +1,14 @@
 [
    {
+    "titulo": "No Man’s Life – Expedition 69",
+    "version": "v0.1.0",
+    "idioma": "Español",
+    "plataformas": "Android/Windows",
+    "categoria": "3D",
+    "imagen": "imagenes/NoMan’sLife–Expedition69/NMLE1.png",
+    "link": "juegos/NoMan’sLife–Expedition69/"
+  },
+   {
     "titulo": "Living With SIster Monochrome Fantasy",
     "version": "v1.00 + DLC",
     "idioma": "Español",
