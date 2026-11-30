@@ -1,5 +1,14 @@
 [
    {
+    "titulo": "Living With Chainsaw ",
+    "version": "v0.90",
+    "idioma": "Español",
+    "plataformas": "Android/Windows",
+    "categoria": "2D",
+    "imagen": "imagenes/LivingWithChainsaw/LivingWithChainsaw1.png",
+    "link": "juegos/LivingWithChainsaw/"
+  },
+   {
     "titulo": "No Man’s Life – Expedition 69",
     "version": "v0.1.0",
     "idioma": "Español",
@@ -414,15 +423,6 @@
     "imagen": "imagenes/FutaAcademy/FutaAcademy1.png",
     "link": "juegos/FutaAcademy/"
   },  
-   {
-    "titulo": "Living With Chainsaw ",
-    "version": "v0.85",
-    "idioma": "Español",
-    "plataformas": "Android/Windows",
-    "categoria": "2D",
-    "imagen": "imagenes/LivingWithChainsaw/LivingWithChainsaw1.png",
-    "link": "juegos/LivingWithChainsaw/"
-  },
    {
     "titulo": "Dream Corruption",
     "version": "v0.47",
