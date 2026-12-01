@@ -1,5 +1,14 @@
 [
    {
+    "titulo": "Jujutsu Trainer",
+    "version": "v0.32",
+    "idioma": "Español",
+    "plataformas": "Android/Windows",
+    "categoria": "2D",
+    "imagen": "imagenes/JujutsuTrainer/JujutsuTrainer1.jpg",
+    "link": "juegos/JujutsuTrainer/"
+  },
+   {
     "titulo": "Love Android Workshop ",
     "version": "v0.58+",
     "idioma": "Español",
@@ -593,15 +602,6 @@
     "categoria": "3D",
     "imagen": "imagenes/Accord/Accord1.jpg",
     "link": "juegos/Accord/"
-  },
-   {
-    "titulo": "Jujutsu Trainer",
-    "version": "v0.28.1",
-    "idioma": "Español",
-    "plataformas": "Android/Windows",
-    "categoria": "2D",
-    "imagen": "imagenes/JujutsuTrainer/JujutsuTrainer1.jpg",
-    "link": "juegos/JujutsuTrainer/"
   },
    {
     "titulo": "Familiar Circumstances (futas)",
