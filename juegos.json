@@ -1,5 +1,14 @@
 [
    {
+    "titulo": "Love Android Workshop ",
+    "version": "v0.58+",
+    "idioma": "Español",
+    "plataformas": "Android/Windows",
+    "categoria": "2D",
+    "imagen": "imagenes/LoveAndroidWorkshop/LoveAndroidWorkshop1.png",
+    "link": "juegos/LoveAndroidWorkshop/"
+  },
+   {
     "titulo": "Genesis Project",
     "version": "v0.4.5",
     "idioma": "Español",
@@ -223,15 +232,6 @@
     "categoria": "2D",
     "imagen": "imagenes/NothingWeird/NothingWeird1.png",
     "link": "juegos/NothingWeird/"
-  },
-   {
-    "titulo": "Love Android Workshop ",
-    "version": "v0.55",
-    "idioma": "Español",
-    "plataformas": "Android/Windows",
-    "categoria": "2D",
-    "imagen": "imagenes/LoveAndroidWorkshop/LoveAndroidWorkshop1.png",
-    "link": "juegos/LoveAndroidWorkshop/"
   },
    {
     "titulo": "Futakin Valley",
