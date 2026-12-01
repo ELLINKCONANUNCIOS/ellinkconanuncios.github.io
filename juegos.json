@@ -1,5 +1,14 @@
 [
    {
+    "titulo": "Seeds of Power ",
+    "version": "v0.10.2",
+    "idioma": "Español",
+    "plataformas": "Android/Windows",
+    "categoria": "3D",
+    "imagen": "imagenes/SeedsofPower/SoP1.png",
+    "link": "juegos/SeedsofPower/"
+  },
+   {
     "titulo": "Jujutsu Trainer",
     "version": "v0.32",
     "idioma": "Español",
