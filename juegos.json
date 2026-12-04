@@ -7,7 +7,7 @@
     "categoria": "3D",
     "imagen": "imagenes/AfterlifeHarem/Afterlife_Harem1.jpg",
     "link": "juegos/afterlifeharem/"
-  }
+  },
    {
     "titulo": "Stuck in My Game",
     "version": "v0.13.0",
@@ -665,5 +665,5 @@
     "categoria": "3D",
     "imagen": "imagenes/ScarletLaw/ScarletLaw1.jpg",
     "link": "juegos/ScarletLaw/"
-  },
+  }
 ]
