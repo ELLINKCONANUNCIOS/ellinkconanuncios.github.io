@@ -1,5 +1,32 @@
 [
    {
+    "titulo": "Afterlife Harem",
+    "version": "v0.4.8",
+    "idioma": "Español",
+    "plataformas": "Android/Windows",
+    "categoria": "3D",
+    "imagen": "imagenes/AfterlifeHarem/Afterlife_Harem1.jpg",
+    "link": "juegos/afterlifeharem/"
+  }
+   {
+    "titulo": "Stuck in My Game",
+    "version": "v0.13.0",
+    "idioma": "Español",
+    "plataformas": "Android/Windows",
+    "categoria": "3D",
+    "imagen": "imagenes/StuckinMyGame/StuckinMyGame1.jpg",
+    "link": "juegos/StuckinMyGame/"
+  },
+  {
+    "titulo": "Masters of the Ring (actual)",
+    "version": "v0.6.3",
+    "idioma": "Español",
+    "plataformas": "Android/Windows",
+    "categoria": "3D",
+    "imagen": "imagenes/MastersoftheRing1/MastersoftheRing11.jpg",
+    "link": "juegos/MastersoftheRing2/"
+  },
+   {
     "titulo": "Seeds of Power ",
     "version": "v0.10.2",
     "idioma": "Español",
@@ -532,15 +559,6 @@
     "link": "juegos/Rec/"
   },
   {
-    "titulo": "Masters of the Ring (actual)",
-    "version": "v0.6.2",
-    "idioma": "Español",
-    "plataformas": "Android/Windows",
-    "categoria": "3D",
-    "imagen": "imagenes/MastersoftheRing1/MastersoftheRing11.jpg",
-    "link": "juegos/MastersoftheRing2/"
-  },
-  {
     "titulo": "Masters of the Ring (version 1)",
     "version": "vFINAL",
     "idioma": "Español",
@@ -575,15 +593,6 @@
     "categoria": "3D",
     "imagen": "imagenes/TheMysteriousAPP/TheMysteriousAPP1.jpg",
     "link": "juegos/TheMysteriousAPP/"
-  },
-   {
-    "titulo": "Stuck in My Game",
-    "version": "v0.12",
-    "idioma": "Español",
-    "plataformas": "Android/Windows",
-    "categoria": "3D",
-    "imagen": "imagenes/StuckinMyGame/StuckinMyGame1.jpg",
-    "link": "juegos/StuckinMyGame/"
   },
   {
     "titulo": "Daily Lives of my Countryside",
@@ -657,13 +666,4 @@
     "imagen": "imagenes/ScarletLaw/ScarletLaw1.jpg",
     "link": "juegos/ScarletLaw/"
   },
-   {
-    "titulo": "Afterlife Harem",
-    "version": "v0.4.7a",
-    "idioma": "Español",
-    "plataformas": "Android/Windows",
-    "categoria": "3D",
-    "imagen": "imagenes/AfterlifeHarem/Afterlife_Harem1.jpg",
-    "link": "juegos/afterlifeharem/"
-  }
 ]
