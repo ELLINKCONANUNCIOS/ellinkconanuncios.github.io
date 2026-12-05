@@ -1,5 +1,14 @@
 [
    {
+    "titulo": "HEY PHIL",
+    "version": "v	0.5.13",
+    "idioma": "Español",
+    "plataformas": "Android/Windows",
+    "categoria": "2D",
+    "imagen": "imagenes/HEYPHIL/HEYPHIL1.jpg",
+    "link": "juegos/HEYPHIL/"
+  },
+   {
     "titulo": "Afterlife Harem",
     "version": "v0.4.8",
     "idioma": "Español",
