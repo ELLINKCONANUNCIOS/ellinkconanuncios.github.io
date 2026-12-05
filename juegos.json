@@ -1,5 +1,14 @@
 [
    {
+    "titulo": "xxxFiles",
+    "version": "v0.3.2",
+    "idioma": "Español",
+    "plataformas": "Android/Windows",
+    "categoria": "3D",
+    "imagen": "imagenes/xxxFiles/xxxFiles1.png",
+    "link": "juegos/xxxFiles/"
+  },
+   {
     "titulo": "HEY PHIL",
     "version": "v0.5.13",
     "idioma": "Español",
