@@ -1,4 +1,13 @@
 [
+  {
+    "titulo": "My Hentai Fantasy",
+    "version": "v0.18.5",
+    "idioma": "Español",
+    "plataformas": "Android/Windows",
+    "categoria": "3D",
+    "imagen": "imagenes/MyHentaiFantasy/MHF1.jpg",
+    "link": "juegos/MyHentaiFantasy/"
+  },
    {
     "titulo": "PokeLewd: For Waifus",
     "version": "v0.10g",
@@ -566,15 +575,6 @@
     "categoria": "2D",
     "imagen": "imagenes/Sisterlife/Sisterlife1.png",
     "link": "juegos/Sisterlife/"
-  },
-  {
-    "titulo": "My Hentai Fantasy",
-    "version": "v0.18.1",
-    "idioma": "Español",
-    "plataformas": "Android/Windows",
-    "categoria": "3D",
-    "imagen": "imagenes/MyHentaiFantasy/MHF1.jpg",
-    "link": "juegos/MyHentaiFantasy/"
   },
   {
     "titulo": "Rec",
