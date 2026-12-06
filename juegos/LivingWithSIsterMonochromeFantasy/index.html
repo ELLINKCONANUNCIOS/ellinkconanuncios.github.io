@@ -459,7 +459,7 @@ Vivir en un mundo de fantasía siempre ha sido tu sueño crecer y convertirte en
 
         <a
           class="btn btn-premium"
-          onclick="premiumAndroid()">
+          onclick="premiumAndroidBaja()">
           Descargar GAMA BAJA (Premium)
         </a>
 
@@ -478,7 +478,7 @@ Vivir en un mundo de fantasía siempre ha sido tu sueño crecer y convertirte en
 
         <a
           class="btn btn-premium"
-          onclick="premiumAndroid()">
+          onclick="premiumAndroidAlta()">
           Descargar GAMA ALTA (Premium)
         </a>
 
@@ -814,36 +814,71 @@ async function comprobarVIP() {
 
 
     // =========================
-    // PREMIUM ANDROID
+    // PREMIUM ANDROID - GAMA BAJA
     // =========================
 
-async function premiumAndroidBaja() {
-  try {
-    const vip = await comprobarVIP();
+    async function premiumAndroidBaja() {
 
-    if (vip) {
-      window.location.href = "https://gofile.io/d/puVbk1iL";
-    } else {
-      window.location.href = "../../vip.html";
+      try {
+
+        const vip = await comprobarVIP();
+
+        if (vip) {
+          window.location.href =
+            "https://gofile.io/d/puVbk1iL";
+        } else {
+          window.location.href =
+            "../../vip.html";
+        }
+
+      } catch (error) {
+
+        console.error(
+          "Error comprobando VIP:",
+          error
+        );
+
+        alert(
+          "No se pudo comprobar tu membresía VIP. Inténtalo nuevamente."
+        );
+
+      }
+
     }
-  } catch (error) {
-    alert("No se pudo comprobar tu membresía VIP.");
-  }
-}
 
-async function premiumAndroidAlta() {
-  try {
-    const vip = await comprobarVIP();
 
-    if (vip) {
-      window.location.href = "https://gofile.io/d/8jlnY50Z";
-    } else {
-      window.location.href = "../../vip.html";
+    // =========================
+    // PREMIUM ANDROID - GAMA ALTA
+    // =========================
+
+    async function premiumAndroidAlta() {
+
+      try {
+
+        const vip = await comprobarVIP();
+
+        if (vip) {
+          window.location.href =
+            "https://gofile.io/d/8jlnY50Z";
+        } else {
+          window.location.href =
+            "../../vip.html";
+        }
+
+      } catch (error) {
+
+        console.error(
+          "Error comprobando VIP:",
+          error
+        );
+
+        alert(
+          "No se pudo comprobar tu membresía VIP. Inténtalo nuevamente."
+        );
+
+      }
+
     }
-  } catch (error) {
-    alert("No se pudo comprobar tu membresía VIP.");
-  }
-}
 
     // =========================
     // PREMIUM PC
