@@ -1,5 +1,23 @@
 [
    {
+    "titulo": "Dream Corruption",
+    "version": "v0.2.5",
+    "idioma": "Español",
+    "plataformas": "Android/Windows",
+    "categoria": "3D",
+    "imagen": "imagenes/DreamCorruption/DreamCorruption1.png",
+    "link": "juegos/DreamCorruption/"
+  },
+   {
+    "titulo": "Living With SIster Monochrome Fantasy",
+    "version": "v1.00 + DLC",
+    "idioma": "Español",
+    "plataformas": "Windows",
+    "categoria": "2D",
+    "imagen": "imagenes/LivingWithSIsterMonochromeFantasy/LivingWithSIster1.png",
+    "link": "juegos/LivingWithSIsterMonochromeFantasy/"
+  },
+   {
     "titulo": "xxxFiles",
     "version": "v0.3.2",
     "idioma": "Español",
@@ -97,15 +115,6 @@
     "categoria": "3D",
     "imagen": "imagenes/NoMan’sLife–Expedition69/NMLE1.png",
     "link": "juegos/NoMan’sLife–Expedition69/"
-  },
-   {
-    "titulo": "Living With SIster Monochrome Fantasy",
-    "version": "v1.00 + DLC",
-    "idioma": "Español",
-    "plataformas": "Windows",
-    "categoria": "2D",
-    "imagen": "imagenes/LivingWithSIsterMonochromeFantasy/LivingWithSIster1.png",
-    "link": "juegos/LivingWithSIsterMonochromeFantasy/"
   },
    {
     "titulo": "Goodbye Eternity",
@@ -495,15 +504,6 @@
     "imagen": "imagenes/FutaAcademy/FutaAcademy1.png",
     "link": "juegos/FutaAcademy/"
   },  
-   {
-    "titulo": "Dream Corruption",
-    "version": "v0.47",
-    "idioma": "Español",
-    "plataformas": "Android/Windows",
-    "categoria": "3D",
-    "imagen": "imagenes/DreamCorruption/DreamCorruption1.png",
-    "link": "juegos/DreamCorruption/"
-  },
    {
     "titulo": "Winter Memorie",
     "version": "v1.00",
