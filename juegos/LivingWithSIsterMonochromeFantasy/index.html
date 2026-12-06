@@ -123,6 +123,21 @@
       display: none;
     }
 
+    /* ===== FILAS DE DESCARGA ANDROID ===== */
+
+    .descargas-fila {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 8px 0;
+    }
+
+    .descargas-fila .btn {
+      margin: 5px;
+    }
+
     /* ===== BOTONES ===== */
 
     .btn {
@@ -301,6 +316,19 @@
         padding: 15px;
       }
 
+      .descargas-fila {
+        flex-direction: column;
+        gap: 0;
+      }
+
+      .descargas-fila .btn {
+        display: block;
+        width: 100%;
+        max-width: 320px;
+        box-sizing: border-box;
+        margin: 8px auto;
+      }
+
       .btn {
         display: block;
         margin: 10px auto;
@@ -372,6 +400,12 @@ Vivir en un mundo de fantasía siempre ha sido tu sueño crecer y convertirte en
 
   <div class="menu-contenedor">
 
+    <div
+      id="btn-android"
+      class="menu-btn"
+      onclick="cambiarSeccion('android')">
+      Descargar Android
+    </div>
 
     <div
       id="btn-pc"
@@ -400,6 +434,62 @@ Vivir en un mundo de fantasía siempre ha sido tu sueño crecer y convertirte en
   <!-- ===== CONTENIDO ===== -->
 
   <div class="seccion-contenido">
+
+    <!-- ⭐ ANDROID -->
+
+    <div id="android" class="section">
+
+      <h3>Enlaces para Android</h3>
+
+      <p>
+        La descarga normal contiene publicidad.
+        La Premium se desbloquea con vip.
+      </p>
+
+      <!-- FILA 1: GAMA BAJA -->
+      <div class="descargas-fila">
+
+        <a
+          href="https://cuty.io/mk2Yly"
+          class="btn btn-normal"
+          target="_blank"
+          rel="noopener noreferrer">
+          Juego Para Gama Baja
+        </a>
+
+        <a
+          class="btn btn-premium"
+          onclick="premiumAndroid()">
+          Descargar GAMA BAJA (Premium)
+        </a>
+
+      </div>
+
+      <!-- FILA 2: GAMA ALTA -->
+      <div class="descargas-fila">
+
+        <a
+          href="https://cuty.io/sJIK0SDTyVVO"
+          class="btn btn-normal"
+          target="_blank"
+          rel="noopener noreferrer">
+          Juego Para Gama Alta
+        </a>
+
+        <a
+          class="btn btn-premium"
+          onclick="premiumAndroid()">
+          Descargar GAMA ALTA (Premium)
+        </a>
+
+      </div>
+
+
+      <a href="../../tutorial/tutorial.html" class="btn-tutorial">
+        📘 Tutorial para pasar los acortadores
+      </a>
+
+    </div>
 
 
     <!-- ⭐ PC -->
@@ -723,6 +813,37 @@ async function comprobarVIP() {
 }
 
 
+    // =========================
+    // PREMIUM ANDROID
+    // =========================
+
+async function premiumAndroidBaja() {
+  try {
+    const vip = await comprobarVIP();
+
+    if (vip) {
+      window.location.href = "https://gofile.io/d/puVbk1iL";
+    } else {
+      window.location.href = "../../vip.html";
+    }
+  } catch (error) {
+    alert("No se pudo comprobar tu membresía VIP.");
+  }
+}
+
+async function premiumAndroidAlta() {
+  try {
+    const vip = await comprobarVIP();
+
+    if (vip) {
+      window.location.href = "https://gofile.io/d/8jlnY50Z";
+    } else {
+      window.location.href = "../../vip.html";
+    }
+  } catch (error) {
+    alert("No se pudo comprobar tu membresía VIP.");
+  }
+}
 
     // =========================
     // PREMIUM PC
@@ -738,7 +859,7 @@ async function comprobarVIP() {
         if (vip) {
 
           window.location.href =
-            "https://gofile.io/d/ZZTqQhIo";
+            "https://cuty.io/uOaU1bJnnoXR";
 
         } else {
 
