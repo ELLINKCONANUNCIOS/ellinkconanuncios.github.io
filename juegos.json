@@ -1,4 +1,13 @@
 [
+   {
+    "titulo": "IsekaiBrothel",
+    "version": "v0.94",
+    "idioma": "Español",
+    "plataformas": "Android/Windows",
+    "categoria": "3D",
+    "imagen": "imagenes/IsekaiBrothel/IsekaiBrothel1.png",
+    "link": "juegos/IsekaiBrothel/"
+  },
   {
     "titulo": "My Hentai Fantasy",
     "version": "v0.18.5",
@@ -412,15 +421,6 @@
     "categoria": "3D",
     "imagen": "imagenes/SpiritLover/SpiritLover1.png",
     "link": "juegos/SpiritLover/"
-  },
-   {
-    "titulo": "IsekaiBrothel",
-    "version": "v0.92",
-    "idioma": "Español",
-    "plataformas": "Android/Windows",
-    "categoria": "3D",
-    "imagen": "imagenes/IsekaiBrothel/IsekaiBrothel1.png",
-    "link": "juegos/IsekaiBrothel/"
   },
    {
     "titulo": "Academy34",
