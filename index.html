@@ -5,22 +5,7 @@
 
 <meta charset="UTF-8">
 
-<title>Link Conanuncios - Catálogo de Juegos Android y PC</title>
-
-<meta
-  name="description"
-  content="Link conAnuncios es un catálogo de juegos para Android y PC. Descubre juegos 2D, 3D y Pixel Art, información, versiones y enlaces."
->
-
-<meta
-  name="robots"
-  content="index, follow"
->
-
-<link
-  rel="canonical"
-  href="https://ellinkconanuncios.github.io/"
->
+<title>Catálogo de Juegos</title>
 
 <meta
   name="viewport"
@@ -202,6 +187,24 @@ h1 {
   border-color: #3498db;
 }
 
+/* Categoría EXCLUSIVOS en dorado */
+.categoria-btn.exclusivos {
+  color: #FFD700;
+  border-color: #8a6d1d;
+}
+
+.categoria-btn.exclusivos:hover {
+  color: #FFD700;
+  background: #2a2412;
+}
+
+.categoria-btn.exclusivos.activa {
+  color: #FFD700;
+  background: #3a2f12;
+  border-color: #FFD700;
+}
+
+
 
 /* ==========================================
    ANUNCIO
@@ -254,12 +257,6 @@ h1 {
   box-sizing: border-box;
 }
 
-
-/* Los enlaces de juegos conservan el aspecto original de las tarjetas */
-.juego-card {
-  text-decoration: none;
-  color: inherit;
-}
 
 .juego-card:hover {
 
@@ -324,6 +321,13 @@ h1 {
 
   margin-top: 5px;
 }
+
+.categoria.exclusivos-tag {
+  background: #3a2f12;
+  color: #FFD700;
+  border: 1px solid #b8860b;
+}
+
 
 
 /* ==========================================
@@ -556,7 +560,7 @@ h1 {
 ========================================== -->
 
 <h1>
-  Link con Anuncios - Catálogo de Juegos
+  Catálogo de Juegos
 </h1>
 
 
@@ -618,7 +622,19 @@ h1 {
     Pixel Art
   </button>
 
+  <button
+    class="categoria-btn exclusivos"
+    onclick="
+      seleccionarCategoria(
+        'Exclusivos',
+        this
+      )
+    "
+  >
+    Exclusivos
+  </button>
 
+ 
 </div>
 
 
@@ -897,10 +913,11 @@ function mostrarPagina(num) {
     juegosPagina
       .map((j, index) => `
 
-        <a
-          href="${j.link}"
+        <div
           class="juego-card"
-          aria-label="Ver ${j.titulo}"
+          onclick="
+            location.href='${j.link}'
+          "
         >
 
 
@@ -918,7 +935,7 @@ function mostrarPagina(num) {
           </h3>
 
 
-          <span class="categoria">
+          <span class="categoria${j.categoria === "Exclusivos" ? " exclusivos-tag" : ""}">
 
             ${
               j.categoria ||
@@ -949,7 +966,7 @@ function mostrarPagina(num) {
           </p>
 
 
-        </a>
+        </div>
 
       `)
       .join("");
@@ -1152,9 +1169,6 @@ cargarJuegos();
 </script>
 
 
-<!-- SOCIAL BAR ADSTERRA - SOLO CATALOGO -->
-<script data-cfasync="false" src="https://biomanos.org/14/06479e67b5b353ce85ceac759ce6d42a"></script>
-  
 </body>
 
 </html>
