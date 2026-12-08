@@ -1,4 +1,13 @@
 [
+   {
+    "titulo": "Training Slayer",
+    "version": "v1.18",
+    "idioma": "Español",
+    "plataformas": "Android/Windows",
+    "categoria": "3D",
+    "imagen": "imagenes/TrainingSlayer/TrainingSlayer1.jpg",
+    "link": "juegos/TrainingSlayer/"
+  },
   {
     "titulo": "Sisterlife",
     "version": "v1.5.0",
@@ -476,15 +485,6 @@
     "categoria": "2D",
     "imagen": "imagenes/LunaHasGone/LunaHasGone1.png",
     "link": "juegos/LunaHasGone/"
-  },
-   {
-    "titulo": "Training Slayer",
-    "version": "v1.16",
-    "idioma": "Español",
-    "plataformas": "Android/Windows",
-    "categoria": "3D",
-    "imagen": "imagenes/TrainingSlayer/TrainingSlayer1.jpg",
-    "link": "juegos/TrainingSlayer/"
   },
    {
     "titulo": "Ethereal Ties ",
