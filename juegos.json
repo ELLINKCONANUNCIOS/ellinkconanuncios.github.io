@@ -1,4 +1,13 @@
-[
+[   
+   {
+    "titulo": "Interacting with Mii-chan",
+    "version": "v1.0.6",
+    "idioma": "Español",
+    "plataformas": "Android/Windows",
+    "categoria": "Exclusivos",
+    "imagen": "imagenes/Mii-chan/Mii-chan1.png",
+    "link": "juegos/Mii-chan/"
+  },
    {
     "titulo": "Hametsu Ganbō to Rabu Rabu Rēpu",
     "version": "vFINAL",
