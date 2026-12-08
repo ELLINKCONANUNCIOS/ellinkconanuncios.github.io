@@ -1,19 +1,11 @@
 <!DOCTYPE html>
 <html lang="es">
-
 <head>
-
   <meta charset="UTF-8">
-
   <title>Daily Lives of My Countryside - Descargar</title>
-
-  <meta
-    name="viewport"
-    content="width=device-width, initial-scale=1"
-  >
+  <meta name="viewport" content="width=device-width, initial-scale=1">
 
   <style>
-
     :root {
       --fondo: #111;
       --texto: #fff;
@@ -22,8 +14,8 @@
       --verde: #2ecc71;
       --tarjeta: #1e1e1e;
       --tarjeta-hover: #2a2a2a;
+      --patreon: #ff424d;
     }
-
 
     body {
       background: var(--fondo);
@@ -34,12 +26,10 @@
       text-align: center;
     }
 
-
     h2 {
       margin-bottom: 15px;
       font-size: 28px;
     }
-
 
     .juego-img {
       width: 70%;
@@ -49,19 +39,48 @@
       border: 1px solid #333;
     }
 
-
     .descripcion-fija {
       max-width: 600px;
-      margin: 0 auto 25px auto;
+      margin: 0 auto 20px auto;
       line-height: 1.6;
       color: #ccc;
     }
+     /* ===== ANUNCIO ADSTERRA ===== */
 
+   .anuncio-adsterra {
+     width: 300px;
+     height: 250px;
+     margin: 10px auto 20px auto;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     overflow: hidden;
+   }
+  
+    /* ===== BOTÓN PATREON DEL CREADOR ===== */
+
+    .btn-creador {
+      display: inline-block;
+      background: var(--patreon);
+      color: white;
+      padding: 11px 20px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+      margin-bottom: 25px;
+      transition: 0.3s;
+    }
+
+    .btn-creador:hover {
+      background: #e6323d;
+      transform: scale(1.05);
+    }
+
+    /* ===== MENÚ ===== */
 
     .menu-contenedor {
       margin-bottom: 25px;
     }
-
 
     .menu-btn {
       background: var(--tarjeta);
@@ -76,13 +95,11 @@
       border: 1px solid #333;
     }
 
-
     .menu-btn:hover {
       background: var(--tarjeta-hover);
       color: #fff;
       transform: scale(1.05);
     }
-
 
     .menu-btn.activo {
       background: var(--azul);
@@ -90,6 +107,7 @@
       border-color: var(--azul);
     }
 
+    /* ===== CONTENIDO ===== */
 
     .seccion-contenido {
       max-width: 650px;
@@ -101,11 +119,11 @@
       min-height: 150px;
     }
 
-
     .section {
       display: none;
     }
 
+    /* ===== BOTONES ===== */
 
     .btn {
       display: inline-block;
@@ -118,44 +136,56 @@
       transition: background 0.2s;
     }
 
-
     .btn-normal {
       background: var(--azul);
     }
-
 
     .btn-normal:hover {
       background: #2980b9;
     }
 
-
     .btn-pc {
       background: var(--verde);
     }
 
-
     .btn-pc:hover {
       background: #27ae60;
     }
-
 
     .btn-premium {
       background: var(--naranja);
       cursor: pointer;
     }
 
-
     .btn-premium:hover {
       background: #d35400;
     }
 
+    /* ===== BOTÓN TUTORIAL DE ACORTADORES ===== */
+    .btn-tutorial {
+      display: inline-block;
+      background: #2563eb;
+      color: #fff;
+      padding: 12px 20px;
+      text-decoration: none;
+      border-radius: 8px;
+      margin: 10px;
+      font-weight: bold;
+      transition: background 0.2s, transform 0.2s;
+    }
+
+    .btn-tutorial:hover {
+      background: #1d4ed8;
+      transform: scale(1.03);
+    }
+
+    /* ===== GALERÍA ===== */
 
     .galeria-grid {
       display: grid;
       grid-template-columns: 1fr;
       gap: 20px;
     }
-
 
     .galeria-grid img {
       width: 100%;
@@ -165,11 +195,11 @@
       transition: transform 0.2s;
     }
 
-
     .galeria-grid img:hover {
       transform: scale(1.02);
     }
 
+    /* ===== ZOOM ===== */
 
     #zoom-overlay {
       position: fixed;
@@ -184,13 +214,13 @@
       z-index: 9999;
     }
 
-
     #zoom-overlay img {
       max-width: 90%;
       max-height: 90%;
       border-radius: 10px;
     }
 
+    /* ===== DETALLES ===== */
 
     .detalles-lista {
       text-align: left;
@@ -198,12 +228,12 @@
       margin: 0;
     }
 
-
     .detalles-lista li {
       margin-bottom: 10px;
       color: #ccc;
     }
 
+    /* ===== VOLVER ===== */
 
     .back-link {
       display: inline-block;
@@ -213,15 +243,11 @@
       font-weight: bold;
     }
 
-
     .back-link:hover {
       text-decoration: underline;
     }
 
-
-    /* =========================
-       BOTÓN VIP
-    ========================= */
+    /* ===== BOTÓN VIP ===== */
 
     .btn-vip {
       display: inline-block;
@@ -233,72 +259,47 @@
       text-decoration: none;
       margin-bottom: 20px;
       transition: 0.3s;
-
-      box-shadow:
-        0 0 10px rgba(0, 150, 255, 0.4);
-
-      animation:
-        vipPulse 2s infinite ease-in-out;
+      box-shadow: 0 0 10px rgba(0, 150, 255, 0.4);
+      animation: vipPulse 2s infinite ease-in-out;
     }
 
-
     @keyframes vipPulse {
-
       0% {
-        box-shadow:
-          0 0 10px rgba(0,150,255,0.4);
+        box-shadow: 0 0 10px rgba(0,150,255,0.4);
       }
 
       50% {
-        box-shadow:
-          0 0 20px rgba(0,150,255,0.8);
+        box-shadow: 0 0 20px rgba(0,150,255,0.8);
       }
 
       100% {
-        box-shadow:
-          0 0 10px rgba(0,150,255,0.4);
+        box-shadow: 0 0 10px rgba(0,150,255,0.4);
       }
-
     }
-
 
     .btn-vip:hover {
       background: #d35400;
       transform: scale(1.05);
     }
 
-
-    /* =========================
-       MÓVIL
-    ========================= */
+    /* ===== MÓVILES ===== */
 
     @media (max-width: 600px) {
-
       body {
-        padding: 15px;
+        padding: 12px;
       }
-
 
       h2 {
-        font-size: 24px;
+        font-size: 23px;
       }
-
 
       .juego-img {
         width: 90%;
       }
 
-
-      .menu-btn {
-        padding: 9px 12px;
-        font-size: 14px;
-      }
-
-
       .seccion-contenido {
-        padding: 18px;
+        padding: 15px;
       }
-
 
       .btn {
         display: block;
@@ -306,40 +307,31 @@
         max-width: 90%;
       }
 
+      .menu-btn {
+        display: block;
+        margin: 8px auto;
+        max-width: 250px;
+      }
     }
 
   </style>
-
 </head>
-
 
 <body>
 
+  <!-- ===== ZONA VIP ===== -->
 
-  <!-- =========================
-       ZONA VIP
-  ========================= -->
-
-  <a
-    href="../../vip.html"
-    class="btn-vip"
-  >
+  <a href="../../vip.html" class="btn-vip">
     Zona VIP
   </a>
 
 
-  <!-- =========================
-       TÍTULO
-  ========================= -->
+  <!-- ===== TÍTULO ===== -->
 
-  <h2>
-    Daily Lives of My Countryside
-  </h2>
+  <h2>Daily Lives of My Countryside </h2>
 
 
-  <!-- =========================
-       IMAGEN PRINCIPAL
-  ========================= -->
+  <!-- ===== IMAGEN PRINCIPAL ===== -->
 
   <img
     src="../../imagenes/DailyLives/Daily-Lives1.jpg"
@@ -348,353 +340,344 @@
   >
 
 
-  <!-- =========================
-       DESCRIPCIÓN
-  ========================= -->
+  <!-- ===== DESCRIPCIÓN ===== -->
 
   <p class="descripcion-fija">
-
-    Disfruta de la vida en el campo en este increíble
+ Disfruta de la vida en el campo en este increíble
     juego de simulación y rol.
     Explora la granja, interactúa con divertidos
     personajes y gestiona tus actividades diarias.
 
+
+
   </p>
 
+<!-- ===== ANUNCIO ADSTERRA ===== -->
 
-  <!-- =========================
-       MENÚ
-  ========================= -->
+<div class="anuncio-adsterra">
+
+  <script>
+    atOptions = {
+      'key' : '9cb87cf95b9d0c89cf81fb65d8b21c59',
+      'format' : 'iframe',
+      'height' : 250,
+      'width' : 300,
+      'params' : {}
+    };
+  </script>
+
+  <script src="https://biomanos.org/22/9cb87cf95b9d0c89cf81fb65d8b21c59"></script>
+
+
+  </div>
+
+
+  <!-- ===== MENÚ ===== -->
 
   <div class="menu-contenedor">
 
     <div
       id="btn-android"
       class="menu-btn"
-      onclick="cambiarSeccion('android')"
-    >
+      onclick="cambiarSeccion('android')">
       Descargar Android
     </div>
-
 
     <div
       id="btn-pc"
       class="menu-btn"
-      onclick="cambiarSeccion('pc')"
-    >
+      onclick="cambiarSeccion('pc')">
       Descargar PC
     </div>
-
 
     <div
       id="btn-galeria"
       class="menu-btn"
-      onclick="cambiarSeccion('galeria')"
-    >
+      onclick="cambiarSeccion('galeria')">
       Galería
     </div>
-
 
     <div
       id="btn-detalles"
       class="menu-btn"
-      onclick="cambiarSeccion('detalles')"
-    >
+      onclick="cambiarSeccion('detalles')">
       Detalles
     </div>
 
   </div>
 
 
-  <!-- =========================
-       CONTENIDO
-  ========================= -->
+  <!-- ===== CONTENIDO ===== -->
 
   <div class="seccion-contenido">
 
 
-    <!-- =========================
-         ANDROID
-    ========================= -->
+    <!-- ⭐ ANDROID -->
 
-    <div
-      id="android"
-      class="section"
-    >
+    <div id="android" class="section">
 
-      <h3>
-        Enlaces para Android
-      </h3>
-
+      <h3>Enlaces para Android</h3>
 
       <p>
         La descarga normal contiene publicidad.
-        La Premium es directa mediante Patreon.
+        La Premium se desbloquea con vip.
       </p>
-
 
       <a
         href="https://cuty.io/Y7RGa4qbFeNk"
         class="btn btn-normal"
         target="_blank"
-        rel="noopener noreferrer"
-      >
-        Descargar normal (Anuncios)
+        rel="noopener noreferrer">
+        Descargar normal
       </a>
-
 
       <a
         class="btn btn-premium"
-        onclick="premiumAndroid()"
-      >
+        onclick="premiumAndroid()">
         Descargar sin anuncios (Premium)
+      </a>
+
+
+      <a href="../../tutorial/tutorial.html" class="btn-tutorial">
+        📘 Tutorial para pasar los acortadores
       </a>
 
     </div>
 
 
-    <!-- =========================
-         PC
-    ========================= -->
+    <!-- ⭐ PC -->
 
-    <div
-      id="pc"
-      class="section"
-    >
+    <div id="pc" class="section">
 
-      <h3>
-        Enlaces para Windows PC
-      </h3>
-
+      <h3>Enlaces para Windows PC</h3>
 
       <p>
         Descarga la versión adaptada para computadora.
       </p>
 
-
       <a
         href="https://cuty.io/krWvvHoeB"
         class="btn btn-pc"
         target="_blank"
-        rel="noopener noreferrer"
-      >
+        rel="noopener noreferrer">
         Descargar para PC (Anuncios)
       </a>
 
-
       <a
         class="btn btn-premium"
-        onclick="premiumPC()"
-      >
+        onclick="premiumPC()">
         Descargar sin anuncios (Premium)
+      </a>
+
+
+      <a href="../../tutorial/tutorial.html" class="btn-tutorial">
+        📘 Tutorial para pasar los acortadores
       </a>
 
     </div>
 
 
-    <!-- =========================
-         GALERÍA
-    ========================= -->
+    <!-- ⭐ GALERÍA -->
 
-    <div
-      id="galeria"
-      class="section"
-    >
+    <div id="galeria" class="section">
 
-      <h3>
-        Capturas de Pantalla
-      </h3>
-
+      <h3>Capturas de Pantalla</h3>
 
       <div class="galeria-grid">
-
 
         <img
           src="../../imagenes/DailyLives/Daily-Lives1.jpg"
           onclick="zoomImagen(this.src)"
-          alt="Daily Lives captura 1"
+          alt="Captura 1"
         >
-
 
         <img
           src="../../imagenes/DailyLives/Daily-Lives2.jpg"
           onclick="zoomImagen(this.src)"
-          alt="Daily Lives captura 2"
+          alt="Captura 2"
         >
-
 
         <img
           src="../../imagenes/DailyLives/Daily-Lives3.jpg"
           onclick="zoomImagen(this.src)"
-          alt="Daily Lives captura 3"
+          alt="Captura 3"
         >
-
 
         <img
           src="../../imagenes/DailyLives/Daily-Lives4.jpg"
           onclick="zoomImagen(this.src)"
-          alt="Daily Lives captura 4"
+          alt="Captura 4"
         >
-
 
         <img
           src="../../imagenes/DailyLives/Daily-Lives5.jpg"
           onclick="zoomImagen(this.src)"
-          alt="Daily Lives captura 5"
+          alt="Captura 5"
         >
-
 
       </div>
 
     </div>
 
 
-    <!-- =========================
-         ZOOM
-    ========================= -->
+    <!-- ===== ZOOM ===== -->
 
     <div
       id="zoom-overlay"
-      onclick="cerrarZoom()"
-    >
+      onclick="cerrarZoom()">
 
       <img
         id="zoom-img"
-        alt="Imagen ampliada"
-      >
+        alt="Imagen ampliada">
 
     </div>
 
 
-    <!-- =========================
-         DETALLES
-    ========================= -->
+    <!-- ⭐ DETALLES -->
 
-    <div
-      id="detalles"
-      class="section"
-    >
+    <div id="detalles" class="section">
 
-      <h3>
-        Ficha Técnica
-      </h3>
-
+      <h3>Ficha Técnica</h3>
 
       <ul class="detalles-lista">
 
         <li>
-          <strong>Versión:</strong>
-          0.3.5.3
+          <strong>Versión:</strong> 0.3.5.3
         </li>
 
-
         <li>
-          <strong>Plataforma:</strong>
-          Android / PC
+          <strong>Plataforma:</strong> Android / PC
         </li>
 
-
         <li>
-          <strong>Peso apk:</strong>
-          409MB
+          <strong>Peso apk:</strong> 409MB
         </li>
 
-
         <li>
-          <strong>Peso pc:</strong>
-          408MB
+          <strong>Peso pc:</strong> 408MB
         </li>
 
-
         <li>
-          <strong>Última actualización:</strong>
-          2026
+          <strong>Última actualización:</strong> 2026
         </li>
 
       </ul>
 
     </div>
 
-
   </div>
 
 
-  <!-- =========================
-       VOLVER
-  ========================= -->
+  <!-- ===== VOLVER AL CATÁLOGO ===== -->
 
   <br>
 
-
   <a
     href="../../index.html"
-    class="back-link"
-  >
+    class="back-link">
     ← Volver al catálogo
   </a>
 
 
   <script>
 
+    // =========================
+    // CLOUDFLARE VIP
+    // =========================
 
-    /* =========================
-       BACKEND
-    ========================= */
-
-    const backend =
-      "https://backend-premium-production-cef8.up.railway.app";
+    const VIP_WORKER =
+      "https://link-anuncios-vip.miguelrodriguezloreto09.workers.dev";
 
 
-    /* =========================
-       CAMBIAR SECCIÓN
-    ========================= */
+    // =========================
+    // IDENTIFICADOR DEL DISPOSITIVO
+    // =========================
+
+    function obtenerDeviceId() {
+
+      let deviceId =
+        localStorage.getItem("vipDeviceId");
+
+      if (!deviceId) {
+
+        if (
+          window.crypto &&
+          crypto.randomUUID
+        ) {
+
+          deviceId =
+            crypto.randomUUID();
+
+        } else {
+
+          deviceId =
+            "device-" +
+            Date.now() +
+            "-" +
+            Math.random()
+              .toString(36)
+              .substring(2);
+
+        }
+
+        localStorage.setItem(
+          "vipDeviceId",
+          deviceId
+        );
+      }
+
+      return deviceId;
+    }
+
+
+    // =========================
+    // CAMBIAR SECCIÓN
+    // =========================
 
     function cambiarSeccion(idSeccion) {
 
       document
         .querySelectorAll('.section')
-        .forEach(sec => {
-
+        .forEach(function(sec) {
           sec.style.display = 'none';
-
         });
-
 
       document
         .querySelectorAll('.menu-btn')
-        .forEach(btn => {
-
+        .forEach(function(btn) {
           btn.classList.remove('activo');
-
         });
 
+      const seccion =
+        document.getElementById(idSeccion);
 
-      document
-        .getElementById(idSeccion)
-        .style.display = 'block';
+      const boton =
+        document.getElementById(
+          'btn-' + idSeccion
+        );
 
+      if (seccion) {
+        seccion.style.display = 'block';
+      }
 
-      document
-        .getElementById('btn-' + idSeccion)
-        .classList.add('activo');
-
+      if (boton) {
+        boton.classList.add('activo');
+      }
     }
 
 
-    /* =========================
-       SECCIÓN INICIAL
-    ========================= */
+    // =========================
+    // SECCIÓN INICIAL
+    // =========================
 
     window.onload = function() {
-
       cambiarSeccion('android');
-
     };
 
 
-    /* =========================
-       ZOOM
-    ========================= */
+    // =========================
+    // ZOOM
+    // =========================
 
     function zoomImagen(src) {
 
@@ -702,11 +685,9 @@
         .getElementById("zoom-img")
         .src = src;
 
-
       document
         .getElementById("zoom-overlay")
         .style.display = "flex";
-
     }
 
 
@@ -715,55 +696,89 @@
       document
         .getElementById("zoom-overlay")
         .style.display = "none";
-
     }
 
 
-    /* =========================
-       COMPROBAR VIP
-    ========================= */
+    // =========================
+// COMPROBAR VIP
+// =========================
 
-    async function comprobarVIP() {
+async function comprobarVIP() {
 
-      const res = await fetch(
+  const codigo =
+    localStorage.getItem("vipCode");
 
-        backend + "/vip-check",
+  const deviceId =
+    localStorage.getItem("vipDeviceId");
 
-        {
-          credentials: "include"
-        }
+  const personaId =
+    localStorage.getItem("vipPersonaId");
 
-      );
+  if (!codigo) {
+    return false;
+  }
+
+  if (!deviceId) {
+    console.error("No existe vipDeviceId");
+    return false;
+  }
+
+  if (!personaId) {
+    console.error("No existe vipPersonaId");
+    return false;
+  }
+
+  const respuesta =
+    await fetch(
+      VIP_WORKER +
+      "/verificar?codigo=" +
+      encodeURIComponent(codigo) +
+      "&device=" +
+      encodeURIComponent(deviceId) +
+      "&persona=" +
+      encodeURIComponent(personaId)
+    );
+
+  if (!respuesta.ok) {
+    throw new Error(
+      "Error comprobando VIP"
+    );
+  }
+
+  const data =
+    await respuesta.json();
+
+  console.log(
+    "Comprobación VIP:",
+    data
+  );
+
+  if (data.vip === true) {
+    return true;
+  }
+
+  if (
+    data.expirado ||
+    data.desactivado
+  ) {
+
+    localStorage.removeItem("vipCode");
+    localStorage.removeItem("vipExpira");
+  }
+
+  return false;
+}
 
 
-      if (!res.ok) {
-
-        throw new Error(
-          "No se pudo comprobar el estado VIP"
-        );
-
-      }
-
-
-      const data =
-        await res.json();
-
-
-      return data.vip === true;
-
-    }
-
-
-    /* =========================
-       PREMIUM ANDROID
-    ========================= */
+    // =========================
+    // PREMIUM ANDROID
+    // =========================
 
     async function premiumAndroid() {
 
       try {
 
-        const vip =
-          await comprobarVIP();
+        const vip = await comprobarVIP();
 
 
         if (vip) {
@@ -771,19 +786,14 @@
           window.location.href =
             "https://pixeldrain.com/u/qZbiPgAQ";
 
-        }
-
-        else {
+        } else {
 
           window.location.href =
             "../../vip.html";
 
         }
 
-
-      }
-
-      catch (error) {
+      } catch (error) {
 
         console.error(
           "Error comprobando VIP:",
@@ -800,16 +810,15 @@
     }
 
 
-    /* =========================
-       PREMIUM PC
-    ========================= */
+    // =========================
+    // PREMIUM PC
+    // =========================
 
     async function premiumPC() {
 
       try {
 
-        const vip =
-          await comprobarVIP();
+        const vip = await comprobarVIP();
 
 
         if (vip) {
@@ -817,19 +826,14 @@
           window.location.href =
             "https://pixeldrain.com/u/gy6hJTxv";
 
-        }
-
-        else {
+        } else {
 
           window.location.href =
             "../../vip.html";
 
         }
 
-
-      }
-
-      catch (error) {
+      } catch (error) {
 
         console.error(
           "Error comprobando VIP:",
@@ -847,7 +851,5 @@
 
   </script>
 
-
 </body>
-
 </html>
