@@ -1,5 +1,14 @@
 [
    {
+    "titulo": "Hametsu Ganbō to Rabu Rabu Rēpu",
+    "version": "vFINAL",
+    "idioma": "Español",
+    "plataformas": "Android/Windows",
+    "categoria": "2D",
+    "imagen": "imagenes/Kokage/Kokage1.jpg",
+    "link": "juegos/Kokage/"
+  },
+   {
     "titulo": "Training Slayer",
     "version": "v1.18",
     "idioma": "Español",
