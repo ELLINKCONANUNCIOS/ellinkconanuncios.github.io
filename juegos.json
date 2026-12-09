@@ -1,5 +1,14 @@
 [   
    {
+    "titulo": "Yes, I’m Loyal",
+    "version": "v0.1",
+    "idioma": "Español",
+    "plataformas": "Android/Windows",
+    "categoria": "Pixel Art",
+    "imagen": "imagenes/Yes,I’mLoyal/Yes,I’mLoyal1.png",
+    "link": "juegos/Yes,I’mLoyal/"
+  },
+   {
     "titulo": "Interacting with Mii-chan",
     "version": "v1.0.6",
     "idioma": "Español",
