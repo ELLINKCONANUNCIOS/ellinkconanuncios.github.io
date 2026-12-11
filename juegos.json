@@ -1,4 +1,13 @@
-[   
+[
+   {
+    "titulo": "Summertime Saga",
+    "version": "v21.0.0 + 0.20.16",
+    "idioma": "Español",
+    "plataformas": "Android/Windows",
+    "categoria": "2D",
+    "imagen": "imagenes/SummertimeSaga/SummertimeSaga1.png",
+    "link": "juegos/SummertimeSaga/"
+  },   
    {
     "titulo": "Avatar: Blood Legacy",
     "version": "v3.5",
