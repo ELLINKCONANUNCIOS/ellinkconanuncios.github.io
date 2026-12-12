@@ -1,5 +1,14 @@
 [
    {
+    "titulo": "Cinnamon Buns",
+    "version": "v0.1.6",
+    "idioma": "Español",
+    "plataformas": "Android/Windows",
+    "categoria": "3D",
+    "imagen": "imagenes/CinnamonBuns/CinnamonBuns1.png",
+    "link": "juegos/CinnamonBuns/"
+  },
+   {
     "titulo": "Summertime Saga",
     "version": "v21.0.0 + 0.20.16",
     "idioma": "Español",
