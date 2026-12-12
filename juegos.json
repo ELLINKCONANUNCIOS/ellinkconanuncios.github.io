@@ -1,5 +1,14 @@
 [
    {
+    "titulo": "Alice in the Apocalypse",
+    "version": "vFINAL",
+    "idioma": "Español",
+    "plataformas": "Android/Windows",
+    "categoria": "2D",
+    "imagen": "imagenes/AliceintheApocalypse/AliceintheApocalypse1.png",
+    "link": "juegos/AliceintheApocalypse/"
+  },   
+   {
     "titulo": "Cinnamon Buns",
     "version": "v0.1.6",
     "idioma": "Español",
