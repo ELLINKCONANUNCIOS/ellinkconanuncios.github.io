@@ -1,5 +1,14 @@
 [
    {
+    "titulo": "Harem of Ankhutep",
+    "version": "v0.34",
+    "idioma": "Español",
+    "plataformas": "Android/Windows",
+    "categoria": "3D",
+    "imagen": "imagenes/HaremofAnkhutep/HaremofAnkhutep1.png",
+    "link": "juegos/HaremofAnkhutep/"
+  },
+   {
     "titulo": "Fantasy Date",
     "version": "v0.63",
     "idioma": "Español",
@@ -511,15 +520,6 @@
     "categoria": "3D",
     "imagen": "imagenes/AfterDark/AfterDark1.png",
     "link": "juegos/AfterDark/"
-  },
-   {
-    "titulo": "Harem of Ankhutep",
-    "version": "v0.33",
-    "idioma": "Español",
-    "plataformas": "Android/Windows",
-    "categoria": "3D",
-    "imagen": "imagenes/HaremofAnkhutep/HaremofAnkhutep1.png",
-    "link": "juegos/HaremofAnkhutep/"
   },
    {
     "titulo": "Academy34",
