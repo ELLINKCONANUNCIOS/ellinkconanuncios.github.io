@@ -1,5 +1,14 @@
 [
    {
+    "titulo": "Gangsta Party",
+    "version": "v0.3.0",
+    "idioma": "Español",
+    "plataformas": "Android/Windows",
+    "categoria": "3D",
+    "imagen": "imagenes/GangstaParty/GangstaParty1.png",
+    "link": "juegos/GangstaParty/"
+  },
+   {
     "titulo": "Harem of Ankhutep",
     "version": "v0.34",
     "idioma": "Español",
