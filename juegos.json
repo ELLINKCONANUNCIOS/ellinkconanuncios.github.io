@@ -1,5 +1,14 @@
 [
    {
+    "titulo": "Fantasy Date",
+    "version": "v0.63",
+    "idioma": "Español",
+    "plataformas": "Android/Windows",
+    "categoria": "3D",
+    "imagen": "imagenes/FantasyDate/FantasyDate1.png",
+    "link": "juegos/FantasyDate/"
+  },
+   {
     "titulo": "Spirit Lover",
     "version": "v0.63",
     "idioma": "Español",
@@ -511,15 +520,6 @@
     "categoria": "3D",
     "imagen": "imagenes/HaremofAnkhutep/HaremofAnkhutep1.png",
     "link": "juegos/HaremofAnkhutep/"
-  },
-   {
-    "titulo": "Fantasy Date",
-    "version": "v0.60",
-    "idioma": "Español",
-    "plataformas": "Android/Windows",
-    "categoria": "3D",
-    "imagen": "imagenes/FantasyDate/FantasyDate1.png",
-    "link": "juegos/FantasyDate/"
   },
    {
     "titulo": "Academy34",
