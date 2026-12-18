@@ -1,5 +1,14 @@
 [
    {
+    "titulo": "New Family",
+    "version": "v1.0.0 FINAL]",
+    "idioma": "Español",
+    "plataformas": "Android/Windows",
+    "categoria": "3D",
+    "imagen": "imagenes/NewFamily/NewFamily1.png",
+    "link": "juegos/NewFamily/"
+  },
+   {
     "titulo": "Red Sonata",
     "version": "v0.21.3]",
     "idioma": "Español",
