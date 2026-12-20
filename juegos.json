@@ -1,5 +1,14 @@
 [
    {
+    "titulo": "My Best Deal",
+    "version": "v4.9",
+    "idioma": "Español",
+    "plataformas": "Android/Windows",
+    "categoria": "3D",
+    "imagen": "imagenes/MyBestDeal/MyBestDeal1.png",
+    "link": "juegos/MyBestDeal/"
+  },
+   {
     "titulo": "PokeSlutsTown",
     "version": "v0.11",
     "idioma": "Español",
