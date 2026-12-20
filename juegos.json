@@ -1,5 +1,14 @@
 [
    {
+    "titulo": "PokeSlutsTown",
+    "version": "v0.11",
+    "idioma": "Español",
+    "plataformas": "Android/Windows",
+    "categoria": "2D",
+    "imagen": "imagenes/PokeSlutsTown/PokeSlutsTown1.png",
+    "link": "juegos/PokeSlutsTown/"
+  },
+   {
     "titulo": "FutaCity",
     "version": "v0.12.5",
     "idioma": "Español",
@@ -421,15 +430,6 @@
     "categoria": "3D",
     "imagen": "imagenes/TheAssessor’sLedger/TheAssessor’sLedger1.png",
     "link": "juegos/TheAssessor’sLedger/"
-  },
-   {
-    "titulo": "PokeSlutsTown",
-    "version": "v0.10",
-    "idioma": "Español",
-    "plataformas": "Android/Windows",
-    "categoria": "2D",
-    "imagen": "imagenes/PokeSlutsTown/PokeSlutsTown1.png",
-    "link": "juegos/PokeSlutsTown/"
   },
    {
     "titulo": "Hornycraft",
