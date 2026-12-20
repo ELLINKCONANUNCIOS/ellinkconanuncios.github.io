@@ -1,5 +1,14 @@
 [
    {
+    "titulo": "FutaCity",
+    "version": "v0.12.5",
+    "idioma": "Español",
+    "plataformas": "Android/Windows",
+    "categoria": "3D",
+    "imagen": "imagenes/FutaCity/FutaCity1.png",
+    "link": "juegos/FutaCity/"
+  },
+   {
     "titulo": "Our Rivalry Continues in Bed!? My Childhood Friend’s Challenge!",
     "version": "vFINAL",
     "idioma": "Español",
