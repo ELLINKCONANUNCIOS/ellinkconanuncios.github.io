@@ -1,5 +1,14 @@
 [
    {
+    "titulo": "New Family",
+    "version": "v1.0.0 FINAL",
+    "idioma": "Español",
+    "plataformas": "Android/Windows",
+    "categoria": "3D",
+    "imagen": "imagenes/NewFamily/NewFamily1.png",
+    "link": "juegos/NewFamily/"
+  },
+   {
     "titulo": "Shakai Seikatsu",
     "version": "v0.27.0",
     "idioma": "Español",
@@ -7,15 +16,6 @@
     "categoria": "3D",
     "imagen": "imagenes/ShakaiSeikatsu/ShakaiSeikatsu1.png",
     "link": "juegos/ShakaiSeikatsu/"
-  },
-   {
-    "titulo": "New Family",
-    "version": "v1.0.0 FINAL]",
-    "idioma": "Español",
-    "plataformas": "Android/Windows",
-    "categoria": "3D",
-    "imagen": "imagenes/NewFamily/NewFamily1.png",
-    "link": "juegos/NewFamily/"
   },
    {
     "titulo": "Red Sonata",
