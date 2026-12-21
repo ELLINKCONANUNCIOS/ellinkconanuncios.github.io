@@ -1,5 +1,14 @@
 [
    {
+    "titulo": "Café Secret Care",
+    "version": "v0.9.6.1",
+    "idioma": "Español",
+    "plataformas": "Windows",
+    "categoria": "3D",
+    "imagen": "imagenes/CaféSecretCare/CaféSecretCare1.png",
+    "link": "juegos/CaféSecretCare/"
+  },
+   {
     "titulo": "My Best Deal",
     "version": "v4.9",
     "idioma": "Español",
