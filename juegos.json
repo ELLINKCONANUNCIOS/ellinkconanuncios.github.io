@@ -1,5 +1,14 @@
 [
    {
+    "titulo": "Invulnerable",
+    "version": "v1.10",
+    "idioma": "Español",
+    "plataformas": "Windows",
+    "categoria": "2D",
+    "imagen": "imagenes/Invulnerable/Invulnerable1.png",
+    "link": "juegos/Invulnerable/"
+  },
+   {
     "titulo": "Secret Care Cafe",
     "version": "v0.9.6.1",
     "idioma": "Español",
