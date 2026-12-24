@@ -1,9 +1,18 @@
 [
    {
+    "titulo": "Gacha Cummy",
+    "version": "v1.13c",
+    "idioma": "Español",
+    "plataformas": "Android/Windows",
+    "categoria": "2D",
+    "imagen": "imagenes/GachaCummy/GachaCummy1.png",
+    "link": "juegos/GachaCummy/"
+  },
+   {
     "titulo": "Invulnerable",
     "version": "v1.10",
     "idioma": "Español",
-    "plataformas": "Windows",
+    "plataformas": "Android/Windows",
     "categoria": "2D",
     "imagen": "imagenes/Invulnerable/Invulnerable1.png",
     "link": "juegos/Invulnerable/"
