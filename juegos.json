@@ -1,5 +1,14 @@
 [
    {
+    "titulo": "ka·lei·do·scope",
+    "version": "v0.06.1",
+    "idioma": "Español",
+    "plataformas": "Android/Windows",
+    "categoria": "3D",
+    "imagen": "imagenes/kaleidoscope/kaleidoscope1.png",
+    "link": "juegos/kaleidoscope/"
+  },
+   {
     "titulo": "Futa Magic: Naughty Transformations",
     "version": "v0.36",
     "idioma": "Español",
