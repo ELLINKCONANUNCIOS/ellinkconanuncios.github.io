@@ -1,0 +1,1176 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Link con Anuncios - Catálogo de Juegos</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style>
+:root {
+  --bg: #030817;
+  --panel: rgba(3, 13, 32, .94);
+  --blue: #087cff;
+  --cyan: #00c8ff;
+  --gold: #ffd34d;
+  --text: #f4f8ff;
+  --muted: #a9bad4;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  padding: 0 18px 24px;
+  color: var(--text);
+  font-family: Arial, Helvetica, sans-serif;
+  background:
+    radial-gradient(ellipse at 50% -15%, rgba(0,115,255,.42), transparent 48%),
+    radial-gradient(ellipse at 100% 55%, rgba(0,65,180,.23), transparent 38%),
+    linear-gradient(135deg, #02040b 0%, #06142e 45%, #020713 100%);
+  min-height: 100vh;
+}
+
+a { color: inherit; }
+
+.site-header {
+  max-width: 1600px;
+  margin: 0 auto 14px;
+  min-height: 158px;
+  padding: 20px clamp(18px, 4vw, 58px);
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  border-bottom: 2px solid #087cff;
+  background: linear-gradient(105deg, #00091c, #031c48 55%, #000716);
+  box-shadow: 0 8px 30px rgba(0,105,255,.25);
+  border-radius: 0 0 18px 18px;
+}
+
+.brand-link {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  text-decoration: none;
+  min-width: 0;
+}
+
+.brand-logo {
+  width: 112px;
+  height: 112px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid var(--cyan);
+  box-shadow: 0 0 12px var(--blue), 0 0 28px rgba(0,145,255,.55);
+  background: #06142e;
+  flex: 0 0 auto;
+}
+
+.brand-copy h1 {
+  margin: 0;
+  font-size: clamp(27px, 4vw, 49px);
+  line-height: 1.08;
+  letter-spacing: -.8px;
+  text-shadow: 0 0 14px rgba(0,130,255,.65);
+}
+
+.brand-copy h1 span { color: var(--cyan); }
+
+.brand-copy p {
+  margin: 9px 0 0;
+  color: #d8eaff;
+  font-size: clamp(13px, 1.8vw, 20px);
+  font-weight: bold;
+}
+
+.navbar {
+  max-width: 1600px;
+  margin: 0 auto 18px;
+  padding: 10px 12px;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  flex-wrap: wrap;
+  border: 1px solid #075cb9;
+  border-radius: 16px;
+  background: rgba(1,8,22,.94);
+  box-shadow: 0 0 18px rgba(0,115,255,.2);
+}
+
+.nav-link {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 17px;
+  border: 1px solid #17345c;
+  border-radius: 12px;
+  background: linear-gradient(#10213a, #050c19);
+  color: #f5f9ff;
+  text-decoration: none;
+  font-weight: bold;
+  transition: .2s;
+}
+
+.nav-link:hover, .nav-link.active {
+  border-color: var(--cyan);
+  background: linear-gradient(#087cff, #0649a5);
+  box-shadow: 0 0 14px rgba(0,145,255,.65);
+}
+
+.nav-link.vip-nav { color: var(--gold); }
+
+.nav-search {
+  margin-left: auto;
+  width: min(100%, 330px);
+}
+
+.input-busqueda {
+  width: 100%;
+  padding: 12px 16px;
+  border: 1px solid #2478d8;
+  border-radius: 25px;
+  background: #050d1b;
+  color: white;
+  font-size: 15px;
+  outline: none;
+}
+
+.input-busqueda:focus {
+  border-color: var(--cyan);
+  box-shadow: 0 0 12px rgba(0,200,255,.5);
+}
+
+.page-layout {
+  max-width: 1600px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 300px;
+  gap: 18px;
+  align-items: start;
+}
+
+.main-panel, .side-card {
+  background: linear-gradient(145deg, #030f24, #010714);
+  border: 2px solid #087cff;
+  border-radius: 18px;
+  box-shadow: 0 0 18px rgba(0,115,255,.24);
+}
+
+.main-panel {
+  min-width: 0;
+  overflow: hidden;
+}
+
+.section-heading {
+  margin: 0;
+  padding: 20px 22px 13px;
+  font-size: clamp(23px, 3vw, 34px);
+  border-bottom: 1px solid rgba(0,130,255,.35);
+}
+
+.section-heading span { color: var(--cyan); }
+
+.categorias {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding: 15px 18px;
+  border-bottom: 1px solid rgba(0,130,255,.35);
+}
+
+.categoria-btn {
+  padding: 10px 17px;
+  border-radius: 11px;
+  border: 1px solid #087cff;
+  background: linear-gradient(#0b1b35, #030a17);
+  color: #eaf5ff;
+  font-weight: bold;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.categoria-btn:hover, .categoria-btn.activa {
+  background: linear-gradient(#087cff, #06449c);
+  box-shadow: 0 0 12px rgba(0,130,255,.5);
+}
+
+.categoria-btn.exclusivos {
+  color: var(--gold);
+  border-color: #bd8b00;
+}
+
+.categoria-btn.exclusivos:hover,
+.categoria-btn.exclusivos.activa {
+  background: linear-gradient(#594000, #241900);
+  border-color: var(--gold);
+}
+
+.anuncio-adsterra, .anuncio-nativo-final {
+  width: 100%;
+  max-width: 900px;
+  margin: 18px auto;
+  text-align: center;
+  overflow: hidden;
+}
+
+.catalogo {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  padding: 18px;
+  width: 100%;
+}
+
+.juego-card {
+  min-width: 0;
+  padding: 11px;
+  border: 1px solid #087cff;
+  border-radius: 15px;
+  background: linear-gradient(155deg, #0a1c38, #030914 75%);
+  text-align: center;
+  cursor: pointer;
+  transition: transform .2s, box-shadow .2s;
+  text-decoration: none;
+  display: block;
+}
+
+.juego-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--cyan);
+  box-shadow: 0 0 17px rgba(0,145,255,.42);
+}
+
+.juego-card img {
+  width: 100%;
+  height: 145px;
+  object-fit: cover;
+  border-radius: 10px;
+  display: block;
+  border: 1px solid rgba(0,160,255,.55);
+}
+
+.juego-card h3 {
+  margin: 12px 0 8px;
+  line-height: 1.3;
+  font-size: 17px;
+}
+
+.juego-card p {
+  color: var(--muted);
+  line-height: 1.4;
+  font-size: 13px;
+  margin: 9px 0 2px;
+}
+
+.categoria {
+  display: inline-block;
+  margin-top: 4px;
+  padding: 5px 9px;
+  border-radius: 6px;
+  background: #0b4d9d;
+  color: #fff;
+  font-size: 11px;
+  font-weight: bold;
+}
+
+.categoria.exclusivos-tag {
+  background: #3a2f12;
+  color: var(--gold);
+  border: 1px solid #b8860b;
+}
+
+.paginacion {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 12px 22px;
+}
+
+.paginacion button {
+  padding: 9px 13px;
+  background: #0a1b36;
+  border: 1px solid #075cb9;
+  border-radius: 8px;
+  color: white;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.paginacion button:hover,
+.paginacion button.activa {
+  background: #087cff;
+  border-color: var(--cyan);
+}
+
+.paginacion button:disabled {
+  opacity: .35;
+  cursor: default;
+}
+
+.paginacion .puntos {
+  padding: 5px;
+  color: var(--muted);
+}
+
+.sidebar {
+  display: grid;
+  gap: 14px;
+}
+
+.side-card {
+  padding: 17px;
+  text-align: center;
+}
+
+.side-card h2 {
+  margin: 0 0 9px;
+  font-size: 23px;
+}
+
+.side-card p {
+  color: #d6e5fa;
+  line-height: 1.45;
+  margin: 7px 0 13px;
+  font-size: 14px;
+}
+
+.vip-card {
+  border-color: #d99a00;
+  background: radial-gradient(circle at 50% 0, rgba(255,184,0,.18), transparent 55%), #080b12;
+  box-shadow: 0 0 15px rgba(255,176,0,.2);
+}
+
+.vip-card h2 {
+  color: var(--gold);
+  font-size: 28px;
+}
+
+.side-action {
+  display: inline-block;
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 24px;
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  background: linear-gradient(#087cff, #06469e);
+  border: 1px solid #25bfff;
+  box-shadow: 0 0 10px rgba(0,125,255,.35);
+}
+
+.vip-card .side-action {
+  color: #201500;
+  background: linear-gradient(#ffe16a, #e99b00);
+  border-color: #ffc52c;
+}
+
+.youtube-mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 62px;
+  height: 42px;
+  margin: 5px auto 10px;
+  border-radius: 12px;
+  background: #f00;
+  color: white;
+  font-size: 24px;
+}
+
+.kofi-card .side-action {
+  background: linear-gradient(#ff9a18, #e75b00);
+  border-color: #ffc04d;
+}
+
+.telegram-card .side-action {
+  background: linear-gradient(#29a9eb, #0876b7);
+  border-color: #6cd1ff;
+}
+
+.about-card { text-align: left; }
+.about-card h2 { font-size: 18px; color: var(--cyan); }
+
+.site-footer {
+  max-width: 1600px;
+  margin: 18px auto 0;
+  padding: 15px 20px;
+  border: 1px solid #075cb9;
+  border-radius: 15px;
+  background: linear-gradient(90deg, #04132c, #020713);
+  color: #dcecff;
+  text-align: center;
+}
+
+.site-footer strong { color: var(--cyan); }
+
+[hidden] { display: none !important; }
+
+@media (max-width: 1100px) {
+  .page-layout {
+    grid-template-columns: minmax(0, 1fr) 260px;
+  }
+
+  .catalogo {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 760px) {
+  body { padding: 0 10px 18px; }
+
+  .site-header {
+    min-height: 110px;
+    padding: 15px;
+  }
+
+  .brand-link { gap: 13px; }
+  .brand-logo { width: 76px; height: 76px; }
+  .brand-copy h1 { font-size: clamp(22px, 6vw, 32px); }
+  .brand-copy p { font-size: 12px; }
+
+  .navbar { gap: 7px; padding: 9px; }
+  .nav-link { padding: 9px 11px; font-size: 13px; }
+
+  .nav-search {
+    order: 2;
+    margin: 3px 0 0;
+    width: 100%;
+  }
+
+  .page-layout {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .sidebar {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .about-card { grid-column: 1 / -1; }
+
+  .section-heading { padding: 17px 15px 12px; }
+  .categorias { padding: 12px; gap: 8px; }
+  .categoria-btn { padding: 9px 12px; font-size: 13px; }
+  .catalogo { padding: 11px; gap: 10px; }
+  .juego-card { padding: 8px; border-radius: 11px; }
+
+  .juego-card img {
+    height: clamp(90px, 25vw, 145px);
+  }
+
+  .juego-card h3 { font-size: 14px; }
+  .juego-card p { font-size: 11px; }
+}
+
+@media (max-width: 420px) {
+  .brand-logo { width: 62px; height: 62px; }
+  .brand-copy h1 { font-size: 21px; }
+  .brand-copy p { font-size: 11px; }
+  .sidebar { grid-template-columns: 1fr; }
+  .about-card { grid-column: auto; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition-duration: .01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+</style>
+</head>
+
+<body id="inicio">
+
+<header class="site-header">
+  <a class="brand-link" href="index.html">
+    <img class="brand-logo"
+      src="imagenes/logo-canal.png"
+      alt="Logo de Link con Anuncios">
+
+    <div class="brand-copy">
+      <h1>Link con <span>Anuncios</span></h1>
+      <p>Juegos · Diversión · Sin Límites</p>
+    </div>
+  </a>
+</header>
+
+<nav class="navbar" aria-label="Navegación principal">
+
+  <a class="nav-link active" href="index.html">⌂ Inicio</a>
+  <a class="nav-link" href="#catalogo">🎮 Catálogo</a>
+  <a class="nav-link vip-nav" href="vip.html">👑 VIP</a>
+  <a class="nav-link" href="tutorial/tutorial.html">ⓘ Tutorial</a>
+  <a class="nav-link" href="#acerca">Acerca de</a>
+
+  <a class="nav-link"
+     href="https://t.me/ellinkconanuncios"
+     target="_blank"
+     rel="noopener noreferrer">
+     ✈ Telegram
+  </a>
+
+  <div class="nav-search">
+    <input type="text"
+      id="buscador"
+      placeholder="Buscar juegos..."
+      oninput="programarActualizacionCatalogo()"
+      class="input-busqueda"
+      aria-label="Buscar juegos">
+  </div>
+
+</nav>
+
+<div class="page-layout">
+
+  <main class="main-panel">
+
+    <h2 class="section-heading">
+      🎮 Catálogo de <span>Juegos</span>
+    </h2>
+
+    <div class="categorias">
+
+      <button class="categoria-btn activa"
+        onclick="seleccionarCategoria('Todos', this)">
+        Todos
+      </button>
+
+      <button class="categoria-btn"
+        onclick="seleccionarCategoria('3D', this)">
+        3D
+      </button>
+
+      <button class="categoria-btn"
+        onclick="seleccionarCategoria('2D', this)">
+        2D
+      </button>
+
+      <button class="categoria-btn"
+        onclick="seleccionarCategoria('Pixel Art', this)">
+        Pixel Art
+      </button>
+
+      <button class="categoria-btn exclusivos"
+        onclick="seleccionarCategoria('Exclusivos', this)">
+        ★ Exclusivos
+      </button>
+
+    </div>
+
+    <!-- BANNER ADSTERRA: SOLO USUARIOS NORMALES -->
+
+    <div id="bannerPublicidad"
+         class="anuncio-adsterra"
+         hidden>
+    </div>
+
+    <!-- CATÁLOGO -->
+
+    <div id="catalogo" class="catalogo"></div>
+
+    <!-- PAGINACIÓN -->
+
+    <div id="paginacion"
+         class="paginacion"
+         aria-label="Páginas del catálogo">
+    </div>
+
+    <!-- ANUNCIO NATIVO -->
+
+    <div id="publicidadNativa"
+         class="anuncio-nativo-final"
+         hidden>
+    </div>
+
+  </main>
+
+  <aside class="sidebar">
+
+    <section class="side-card vip-card">
+      <h2>👑 Zona VIP</h2>
+      <p>Accede a juegos exclusivos y contenido premium.</p>
+      <a class="side-action" href="vip.html">
+        Más información →
+      </a>
+    </section>
+
+    <section class="side-card youtube-card">
+      <h2>¡Síguenos en YouTube!</h2>
+      <div class="youtube-mark">▶</div>
+      <p><strong>Ellinks Conanuncios</strong></p>
+      <a class="side-action"
+         href="https://www.youtube.com/@EllinksConanuncios"
+         target="_blank"
+         rel="noopener noreferrer">
+        Visitar canal
+      </a>
+    </section>
+
+    <section class="side-card telegram-card">
+      <h2>✈ Telegram</h2>
+      <p>Únete a nuestro canal para conocer las novedades.</p>
+      <a class="side-action"
+         href="https://t.me/ellinkconanuncios"
+         target="_blank"
+         rel="noopener noreferrer">
+        Unirse a Telegram
+      </a>
+    </section>
+
+    <section class="side-card kofi-card">
+      <h2>☕ Apoya el proyecto</h2>
+      <p>Si te gusta la página, puedes ayudar a mantener el proyecto.</p>
+      <a class="side-action"
+         href="https://ko-fi.com/ellinkconanuncios"
+         target="_blank"
+         rel="noopener noreferrer">
+        Apóyame en Ko-fi →
+      </a>
+    </section>
+
+    <section class="side-card about-card" id="acerca">
+      <h2>Acerca de Link con Anuncios</h2>
+      <p>
+        Un catálogo para descubrir juegos de Android y PC.
+        Algunos enlaces incluyen anuncios que ayudan a apoyar
+        el mantenimiento y crecimiento del proyecto.
+        ¡Gracias por visitarnos!
+      </p>
+    </section>
+
+  </aside>
+
+</div>
+
+<footer class="site-footer">
+  Disfruta de los mejores juegos.
+  ¡Gracias por visitar <strong>Link con Anuncios</strong>!
+</footer>
+
+<script>
+/* ==========================================
+   CONFIGURACIÓN
+========================================== */
+
+const juegosPorPagina = 30;
+
+const VIP_WORKER =
+  "https://link-anuncios-vip.miguelrodriguezloreto09.workers.dev";
+
+const SMARTLINK =
+  "https://apiguinee.org/4/f4b60cfeaeca924f829508b25c0f44e8";
+
+let juegos = [];
+let paginaActual = 1;
+let categoriaActual = "Todos";
+let esVIP = false;
+let temporizadorBusqueda;
+
+
+/* ==========================================
+   COMPROBAR VIP
+========================================== */
+
+async function comprobarVIP() {
+
+  try {
+
+    const codigo = localStorage.getItem("vipCode");
+
+    if (!codigo) return false;
+
+    const respuesta = await fetch(
+      VIP_WORKER + "/verificar?codigo=" +
+      encodeURIComponent(codigo),
+      { cache: "no-store" }
+    );
+
+    if (!respuesta.ok) return false;
+
+    const datos = await respuesta.json();
+
+    return datos.vip === true;
+
+  } catch (error) {
+
+    console.error("Error comprobando VIP:", error);
+
+    return false;
+
+  }
+
+}
+
+
+/* ==========================================
+   CARGAR ANUNCIOS
+========================================== */
+
+function cargarPublicidad() {
+
+  if (esVIP) return;
+
+  const banner = document.getElementById("bannerPublicidad");
+
+  const nativo = document.getElementById("publicidadNativa");
+
+  banner.hidden = false;
+
+  window.atOptions = {
+    key: "9cb87cf95b9d0c89cf81fb65d8b21c59",
+    format: "iframe",
+    height: 250,
+    width: 300,
+    params: {}
+  };
+
+  const scriptBanner = document.createElement("script");
+
+  scriptBanner.src =
+    "https://biomanos.org/22/9cb87cf95b9d0c89cf81fb65d8b21c59";
+
+  banner.appendChild(scriptBanner);
+
+
+  /* ANUNCIO NATIVO */
+
+  nativo.hidden = false;
+
+  const contenedor = document.createElement("div");
+
+  contenedor.id =
+    "container-7447a6082bdee681658207176e987560";
+
+  nativo.appendChild(contenedor);
+
+  const scriptNativo = document.createElement("script");
+
+  scriptNativo.async = true;
+
+  scriptNativo.setAttribute("data-cfasync", "false");
+
+  scriptNativo.src =
+    "https://biomanos.org/21/7447a6082bdee681658207176e987560";
+
+  nativo.appendChild(scriptNativo);
+
+
+  /* SOCIAL BAR */
+
+  const socialBar = document.createElement("script");
+
+  socialBar.async = true;
+
+  socialBar.setAttribute("data-cfasync", "false");
+
+  socialBar.src =
+    "https://carwheelcn.com/14/06479e67b5b353ce85ceac759ce6d42a";
+
+  document.body.appendChild(socialBar);
+
+}
+
+
+/* ==========================================
+   BUSCADOR
+========================================== */
+
+function programarActualizacionCatalogo() {
+
+  clearTimeout(temporizadorBusqueda);
+
+  temporizadorBusqueda = setTimeout(() => {
+    actualizarCatalogo();
+  }, 120);
+
+}
+
+
+/* ==========================================
+   CARGAR JUEGOS
+========================================== */
+
+async function cargarJuegos() {
+
+  try {
+
+    const respuesta = await fetch("juegos.json");
+
+    if (!respuesta.ok) {
+      throw new Error("No se pudo cargar juegos.json");
+    }
+
+    juegos = await respuesta.json();
+
+    mostrarPagina(1);
+
+  } catch (error) {
+
+    console.error("Error cargando juegos:", error);
+
+    document.getElementById("catalogo").innerHTML = `
+      <p style="text-align:center;color:#ff6b6b;grid-column:1/-1;">
+        No se pudieron cargar los juegos.
+        <br>
+        Revisa que juegos.json esté en la misma carpeta.
+      </p>
+    `;
+
+  }
+
+}
+
+
+/* ==========================================
+   SELECCIONAR CATEGORÍA
+========================================== */
+
+function seleccionarCategoria(categoria, boton) {
+
+  categoriaActual = categoria;
+
+  paginaActual = 1;
+
+  document.querySelectorAll(".categoria-btn")
+    .forEach(btn => btn.classList.remove("activa"));
+
+  boton.classList.add("activa");
+
+  actualizarCatalogo();
+
+}
+
+
+/* ==========================================
+   FILTRAR JUEGOS
+========================================== */
+
+function obtenerJuegosFiltrados() {
+
+  const texto = document.getElementById("buscador")
+    .value.toLowerCase().trim();
+
+  return juegos.filter(juego => {
+
+    const coincideCategoria =
+      categoriaActual === "Todos" ||
+      juego.categoria === categoriaActual;
+
+    const coincideBusqueda =
+      String(juego.titulo || "")
+      .toLowerCase()
+      .includes(texto);
+
+    return coincideCategoria && coincideBusqueda;
+
+  });
+
+}
+
+
+/* ==========================================
+   ACTUALIZAR CATÁLOGO
+========================================== */
+
+function actualizarCatalogo() {
+
+  paginaActual = 1;
+
+  mostrarPagina(1);
+
+}
+
+
+/* ==========================================
+   ABRIR JUEGO
+========================================== */
+
+function abrirJuego(evento, enlace) {
+
+  evento.preventDefault();
+
+  if (!esVIP) {
+
+    window.open(
+      SMARTLINK,
+      "_blank",
+      "noopener,noreferrer"
+    );
+
+  }
+
+  window.location.href = enlace;
+
+}
+
+
+/* ==========================================
+   MOSTRAR PÁGINA
+========================================== */
+
+function mostrarPagina(numero) {
+
+  const filtrados = obtenerJuegosFiltrados();
+
+  const totalPaginas = Math.max(
+    1,
+    Math.ceil(filtrados.length / juegosPorPagina)
+  );
+
+  paginaActual = Math.max(
+    1,
+    Math.min(numero, totalPaginas)
+  );
+
+  const inicio = (paginaActual - 1) * juegosPorPagina;
+
+  const fin = inicio + juegosPorPagina;
+
+  const juegosPagina = filtrados.slice(inicio, fin);
+
+  const catalogo = document.getElementById("catalogo");
+
+  catalogo.innerHTML = "";
+
+  if (juegosPagina.length === 0) {
+
+    catalogo.innerHTML = `
+      <p style="grid-column:1/-1;text-align:center;">
+        No se encontraron juegos.
+      </p>
+    `;
+
+  }
+
+  juegosPagina.forEach((juego, index) => {
+
+    const tarjeta = document.createElement("a");
+
+    tarjeta.className = "juego-card";
+
+    tarjeta.href = juego.link;
+
+    tarjeta.addEventListener("click", evento => {
+      abrirJuego(evento, juego.link);
+    });
+
+    const imagen = document.createElement("img");
+
+    imagen.src = juego.imagen;
+
+    imagen.alt = juego.titulo || "Juego";
+
+    imagen.loading = index < 4 ? "eager" : "lazy";
+
+    imagen.decoding = "async";
+
+    const titulo = document.createElement("h3");
+
+    titulo.textContent = juego.titulo || "";
+
+    const categoria = document.createElement("span");
+
+    categoria.className = "categoria";
+
+    if (juego.categoria === "Exclusivos") {
+      categoria.classList.add("exclusivos-tag");
+    }
+
+    categoria.textContent = juego.categoria || "Sin categoría";
+
+    const detalles = document.createElement("p");
+
+    detalles.textContent = [
+      juego.version,
+      juego.idioma,
+      juego.plataformas
+    ].filter(Boolean).join(" • ");
+
+    tarjeta.appendChild(imagen);
+    tarjeta.appendChild(titulo);
+    tarjeta.appendChild(categoria);
+    tarjeta.appendChild(detalles);
+
+    catalogo.appendChild(tarjeta);
+
+  });
+
+  generarPaginacion(filtrados.length);
+
+}
+
+
+/* ==========================================
+   PAGINACIÓN INTELIGENTE
+========================================== */
+
+function cambiarPagina(numero) {
+
+  mostrarPagina(numero);
+
+  document.getElementById("catalogo")
+    .scrollIntoView({
+      behavior: "smooth",
+      block: "start"
+    });
+
+}
+
+function generarPaginacion(totalJuegos) {
+
+  const contenedor = document.getElementById("paginacion");
+
+  const totalPaginas = Math.ceil(
+    totalJuegos / juegosPorPagina
+  );
+
+  contenedor.innerHTML = "";
+
+  if (totalPaginas <= 1) return;
+
+
+  function crearBoton(texto, numero, activo = false, desactivado = false) {
+
+    const boton = document.createElement("button");
+
+    boton.type = "button";
+
+    boton.textContent = texto;
+
+    boton.disabled = desactivado;
+
+    if (activo) {
+
+      boton.classList.add("activa");
+
+      boton.setAttribute("aria-current", "page");
+
+    }
+
+    boton.addEventListener("click", () => {
+      cambiarPagina(numero);
+    });
+
+    contenedor.appendChild(boton);
+
+  }
+
+
+  function crearPuntos() {
+
+    const puntos = document.createElement("span");
+
+    puntos.className = "puntos";
+
+    puntos.textContent = "…";
+
+    contenedor.appendChild(puntos);
+
+  }
+
+
+  /* BOTÓN ANTERIOR */
+
+  crearBoton(
+    "←",
+    paginaActual - 1,
+    false,
+    paginaActual === 1
+  );
+
+
+  /* PÁGINAS VISIBLES */
+
+  const paginas = new Set([
+    1,
+    totalPaginas,
+    paginaActual,
+    paginaActual - 1,
+    paginaActual + 1
+  ]);
+
+  if (paginaActual <= 2) {
+
+    paginas.add(2);
+    paginas.add(3);
+
+  }
+
+  if (paginaActual >= totalPaginas - 1) {
+
+    paginas.add(totalPaginas - 1);
+    paginas.add(totalPaginas - 2);
+
+  }
+
+  const visibles = [...paginas]
+    .filter(numero => numero >= 1 && numero <= totalPaginas)
+    .sort((a, b) => a - b);
+
+  let anterior = 0;
+
+  visibles.forEach(numero => {
+
+    if (anterior && numero - anterior === 2) {
+
+      crearBoton(
+        anterior + 1,
+        anterior + 1,
+        paginaActual === anterior + 1
+      );
+
+    } else if (anterior && numero - anterior > 2) {
+
+      crearPuntos();
+
+    }
+
+    crearBoton(
+      numero,
+      numero,
+      numero === paginaActual
+    );
+
+    anterior = numero;
+
+  });
+
+
+  /* BOTÓN SIGUIENTE */
+
+  crearBoton(
+    "→",
+    paginaActual + 1,
+    false,
+    paginaActual === totalPaginas
+  );
+
+}
+
+
+/* ==========================================
+   INICIAR
+========================================== */
+
+async function iniciar() {
+
+  esVIP = await comprobarVIP();
+
+  if (!esVIP) {
+    cargarPublicidad();
+  }
+
+  await cargarJuegos();
+
+}
+
+iniciar();
+
+</script>
+
+</body>
+</html>
