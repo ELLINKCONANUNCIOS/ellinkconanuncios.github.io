@@ -893,13 +893,34 @@ function abrirJuego(evento, enlace) {
 
   evento.preventDefault();
 
+  // El Smartlink solo se abre una vez cada 5 minutos.
+  // La marca de tiempo se comparte entre las pestañas del sitio.
   if (!esVIP) {
 
-    window.open(
-      SMARTLINK,
-      "_blank",
-      "noopener,noreferrer"
-    );
+    const ahora = Date.now();
+    const intervalo = 5 * 60 * 1000;
+    let ultimoAnuncio = 0;
+
+    try {
+      ultimoAnuncio = Number(localStorage.getItem("ultimoSmartlink")) || 0;
+    } catch (error) {
+      console.error("No se pudo leer el contador:", error);
+    }
+
+    if (ahora - ultimoAnuncio >= intervalo) {
+
+      const anuncio = window.open(SMARTLINK, "_blank");
+
+      if (anuncio) {
+        anuncio.opener = null;
+        try {
+          localStorage.setItem("ultimoSmartlink", String(ahora));
+        } catch (error) {
+          console.error("No se pudo guardar el contador:", error);
+        }
+      }
+
+    }
 
   }
 
